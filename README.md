@@ -47,7 +47,7 @@ tokio = { version = "1", features = ["full"] }
 
 The package is `slashbuilder-substrate-kit`; **the library is still imported as `substrate_kit`**
 (`use substrate_kit::lifecycle::Lifecycle;`). Its identity dependency is
-`slashbuilder-identity-kit`, imported as `identity_kit`. Requires Rust 1.88 or newer.
+`slashbuilder-identity-kit`, imported as `identity_kit`. Requires Rust 1.89 or newer.
 
 ## Quick start
 
