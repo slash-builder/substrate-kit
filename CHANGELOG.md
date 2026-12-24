@@ -11,6 +11,10 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 First public release. Status is alpha: `lifecycle`, `cgroup` (read-only), `mount` and
 `principal` are real; `socket` is a stub with a design note.
 
+### Changed
+
+- Depend on `slashbuilder-identity-kit` 0.3 with `default-features = false, features = ["client"]`; `chrono` and `oauth2` leave the dependency graph. Minimum supported Rust is now 1.89. Dropped the unused `async-trait` dependency.
+
 ### Added
 
 - Public module surface: `lifecycle`, `cgroup`, `mount`, `principal`, `socket`.
