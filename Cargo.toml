@@ -29,7 +29,7 @@ thiserror = "2.0"
 async-trait = "0.1"
 # The public API returns identity-kit's `ServicePrincipal` verbatim (see `principal.rs`), so this is a real runtime
 # dependency, not a dev-only one. The library is still imported as `identity_kit`.
-slashbuilder-identity-kit = "0.2"
+slashbuilder-identity-kit = "0.3"
 
 [dev-dependencies]
 tokio = { version = "1", features = ["full", "test-util"] }
